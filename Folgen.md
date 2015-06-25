@@ -1,0 +1,1 @@
+Es ist möglich einem User zu folgen. Beim Folgen eines Users werden Posts von diesem im Stream auf meiner Startseite angezeigt.  Außerdem kann der User dem gefolgt wird, den Folgenden in seine Kreise einsortieren um ihm weitere Kreisnachrichten (Posts) zukommen zu lassen.
