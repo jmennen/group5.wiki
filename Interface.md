@@ -23,37 +23,21 @@ Wenn ein Fehler auftritt:
 Sonst:
 
 `{
-
     "data" : [
-
         {"answer_to" : <null, wenn der Post keine Antwort ist, sonst die ID des original Posts>,
-
          "created" : <DateTime - Zeitpunkt, zu dem der Post erstellt wurde, Format: YYYY-MM-DD\THH:mm:ss\Z>,
-
          "creator" : <ID des Erstellers>,    
-
          "id" : <ID des Posts>,    
-
          "mentions" : [<ID des erwähnten Benutzers>, ...],       
-
          "message_ptr": <=== ID des Posts>,
-
          "original_message": <null, wenn dies kein Repost ist, sonst ID des original Posts>,       
-
          "public" : <true, wenn die Nachricht öffentlich ist, false sonst>       
-
          "text" : <string, Text des Posts>,          
-
          "themes" : [<string, Text eines erwähnten Themas>, ...],    
-
         },
-
         ...
-
     ],
-
     "result" : true
-
 }`
 
 
