@@ -43,6 +43,8 @@ Sonst:
 }`
 
 
+--
+
 * `HTTP POST http://<Service-URL>/messaging/circlemessage/new/json`
 Hierbei kann ein neuer Post erstellt werden.
 POST DATA muss die folgenden Informationen enthalten (Es handelt sich dabei um Formulardaten):
