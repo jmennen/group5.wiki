@@ -1,3 +1,3 @@
 Welcome to the group5 wiki!
 
-Here we will create the documentation of all functions of the buzzit social network.
+The following pages contain the documentation of all fuctions of the buzzit project
