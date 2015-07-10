@@ -1,7 +1,10 @@
 Das Interface erlaubt den Zugriff auf buzzit-Funktionen mit Hilfe von HTTP POST und GET.
 Dabei exstieren folgende Möglichkeiten:
+
 1. `HTTP GET http://<Service-URL>/messaging/circlemessage/getall/json`
+
 2. `HTTP POST http://<Service-URL>/messaging/circlemessage/new/json`
+
 
 Im folgenden werden die beiden Möglichkeiten erklärt:
 1. `HTTP GET http://<URL>/messaging/circlemessage/getall/json` erlaubt den Zugriff auf alle Posts des eingeloggten Users. Dabei sind als GET Parameter der <username> und das <password> des einzuloggenden Users zu übergeben.
