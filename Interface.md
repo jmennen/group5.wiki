@@ -14,10 +14,8 @@ Ein Beispiel Aufruf sieht wie folgt aus:
 Hierbei erhält der Client JSON Daten zurück.
 Diese sind wie folgt definiert:
 Wenn ein Fehler auftritt:
-
 `{
     "error" : "<ERROR MESSAGE>",
-
     "result" : false // optional
 }`
 
