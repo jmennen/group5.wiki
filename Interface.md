@@ -8,7 +8,7 @@ Dabei exstieren folgende Möglichkeiten:
 
 Im folgenden werden die beiden Möglichkeiten erklärt:
 
-1. `HTTP GET http://<URL>/messaging/circlemessage/getall/json` erlaubt den Zugriff auf alle Posts des eingeloggten Users. Dabei sind als GET Parameter der Benutzername und das Passwort des einzuloggenden Users zu übergeben.
+* `HTTP GET http://<URL>/messaging/circlemessage/getall/json` erlaubt den Zugriff auf alle Posts des eingeloggten Users. Dabei sind als GET Parameter der Benutzername und das Passwort des einzuloggenden Users zu übergeben.
 Ein Beispiel Aufruf sieht wie folgt aus:
 `HTTP GET http://example.com/messaging/circlemessage/getall/json?username=TestUser&password=test123`
 Hierbei erhält der Client JSON Daten zurück.
@@ -41,7 +41,7 @@ Sonst:
 }`
 
 
-2. `HTTP POST http://<Service-URL>/messaging/circlemessage/new/json`
+* `HTTP POST http://<Service-URL>/messaging/circlemessage/new/json`
 Hierbei kann ein neuer Post erstellt werden.
 POST DATA muss die folgenden Informationen enthalten (Es handelt sich dabei um Formulardaten):
 <ul>
