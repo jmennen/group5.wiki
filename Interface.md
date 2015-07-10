@@ -44,9 +44,11 @@ Sonst:
 2. `HTTP POST http://<Service-URL>/messaging/circlemessage/new/json`
 Hierbei kann ein neuer Post erstellt werden.
 POST DATA muss die folgenden Informationen enthalten (Es handelt sich dabei um Formulardaten):
-- username  --- der Benutzername des einzuloggenden Benutzers.
-- password  --- das Passwort des Benutzers.
-- text      --- Der Zu Postende Text. Maximal 140 Zeichen.
+<ul>
+<li>username  --- der Benutzername des einzuloggenden Benutzers.</li>
+<li>- password  --- das Passwort des Benutzers.</li>
+<li>- text      --- Der Zu Postende Text. Maximal 140 Zeichen.</li>
+</ul>
 
 Der Client erhält JSON Daten zurück:
 Wenn Fehler auftreten:
