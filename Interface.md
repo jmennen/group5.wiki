@@ -17,6 +17,7 @@ Wenn ein Fehler auftritt:
 
 `{
     "error" : "<ERROR MESSAGE>",
+
     "result" : false // optional
 }`
 
