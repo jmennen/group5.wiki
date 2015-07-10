@@ -31,7 +31,7 @@ Sonst:
          "mentions" : [<ID des erwähnten Benutzers>, ...],       
          "message_ptr": <=== ID des Posts>,
          "original_message": <null, wenn dies kein Repost ist, sonst ID des original Posts>,       
-         "public" : <true, wenn die Nachricht öffentlich ist, false sonst>       
+         "public" : <true, wenn die Nachricht öffentlich ist, false sonst>,       
          "text" : <string, Text des Posts>,          
          "themes" : [<string, Text eines erwähnten Themas>, ...],    
         },
