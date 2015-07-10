@@ -16,7 +16,7 @@ Diese sind wie folgt definiert:
 Wenn ein Fehler auftritt:
 
 `{
-    "error" : "<ERROR MESSAGE>", <br>
+    "error" : "<ERROR MESSAGE>", \n
     "result" : false // optional
 }`
 
